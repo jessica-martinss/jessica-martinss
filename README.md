@@ -30,7 +30,8 @@
 ## 📖 Atualmente estudando
 
 - Lógica de programação
-- Python e C
+- Python
+- APIs
 - Banco de dados SQL
 - Desenvolvimento de Software
 
