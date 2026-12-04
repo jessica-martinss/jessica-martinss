@@ -35,10 +35,6 @@
 - Banco de dados SQL
 - Desenvolvimento de Software
 
-## 🚀 Projetos
-
-Em construção! Em breve, novos projetos acadêmicos e pessoais.
-
 ---
 
 <div align="center">
